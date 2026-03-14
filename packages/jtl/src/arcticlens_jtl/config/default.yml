@@ -1,0 +1,48 @@
+# ArcticLens JTL Analyzer — Default Configuration
+
+input:
+  columns: null    # null = auto-detect JTL headers; or explicit list
+  delimiter: null  # null = auto-detect; or "," or "\t"
+
+percentiles: [50, 90, 95, 99]
+
+throughput:
+  enabled: true
+
+compare:
+  weights:
+    p95_ms: 3
+    error_rate: 5
+    throughput_rps: 2
+    p99_ms: 2
+  baseline_floor: 1.0  # minimum baseline value to avoid division by zero
+
+rules:
+  - name: high_error_rate
+    metric: error_rate
+    op: ">="
+    value: 0.05
+    severity: critical
+    gate: true
+    per_label: true
+
+  - name: slow_p95
+    metric: p95_ms
+    op: ">="
+    value: 3000
+    severity: major
+    gate: false
+    per_label: true
+
+  - name: very_slow_p99
+    metric: p99_ms
+    op: ">="
+    value: 5000
+    severity: critical
+    gate: true
+    per_label: true
+
+ai:
+  enabled: true
+  provider: anthropic
+  model: claude-sonnet-4-5-20250929

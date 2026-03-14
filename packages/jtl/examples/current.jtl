@@ -1,0 +1,16 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1707900000000,120,GET /api/users,200,OK,Thread Group 1-1,text,true,,1024,256,5,5,http://localhost:8080/api/users,110,0,5
+1707900000100,95,GET /api/users,200,OK,Thread Group 1-2,text,true,,1024,256,5,5,http://localhost:8080/api/users,88,0,4
+1707900000200,350,POST /api/orders,201,Created,Thread Group 1-3,text,true,,512,1024,5,5,http://localhost:8080/api/orders,340,0,6
+1707900000300,150,GET /api/users,200,OK,Thread Group 1-1,text,true,,1024,256,5,5,http://localhost:8080/api/users,140,0,5
+1707900000400,4500,POST /api/orders,500,Internal Server Error,Thread Group 1-3,text,false,Server Error,128,1024,5,5,http://localhost:8080/api/orders,4490,0,6
+1707900000500,80,GET /api/health,200,OK,Thread Group 1-4,text,true,,64,128,5,5,http://localhost:8080/api/health,75,0,3
+1707900000600,200,GET /api/users,200,OK,Thread Group 1-2,text,true,,1024,256,5,5,http://localhost:8080/api/users,190,0,5
+1707900000700,300,POST /api/orders,201,Created,Thread Group 1-3,text,true,,512,1024,5,5,http://localhost:8080/api/orders,290,0,6
+1707900000800,180,GET /api/users,200,OK,Thread Group 1-1,text,true,,1024,256,5,5,http://localhost:8080/api/users,170,0,5
+1707900000900,90,GET /api/health,200,OK,Thread Group 1-4,text,true,,64,128,5,5,http://localhost:8080/api/health,85,0,3
+1707900001000,250,GET /api/products,200,OK,Thread Group 1-5,text,true,,2048,256,5,5,http://localhost:8080/api/products,240,0,5
+1707900001100,3200,POST /api/orders,504,Gateway Timeout,Thread Group 1-3,text,false,Timeout,0,1024,5,5,http://localhost:8080/api/orders,3190,0,6
+1707900001200,110,GET /api/users,200,OK,Thread Group 1-2,text,true,,1024,256,5,5,http://localhost:8080/api/users,100,0,4
+1707900001300,75,GET /api/health,200,OK,Thread Group 1-4,text,true,,64,128,5,5,http://localhost:8080/api/health,70,0,3
+1707900001400,280,GET /api/products,200,OK,Thread Group 1-5,text,true,,2048,256,5,5,http://localhost:8080/api/products,270,0,5

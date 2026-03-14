@@ -1,0 +1,27 @@
+[project]
+name = "arcticlens-workspace"
+version = "0.1.0"
+description = "ArcticLens - Agentic AI for Performance Engineering (workspace root)"
+requires-python = ">=3.14"
+dependencies = [
+    "arcticlens-core",
+    "arcticlens-jtl",
+]
+
+[project.optional-dependencies]
+ai = ["arcticlens-jtl[ai]"]
+
+[tool.uv.workspace]
+members = ["packages/core", "packages/jtl"]
+
+[tool.uv.sources]
+arcticlens-core = { workspace = true }
+arcticlens-jtl = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=6.0",
+    "ruff>=0.9",
+    "pyrefly>=0.9",
+]
