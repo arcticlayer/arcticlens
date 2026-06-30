@@ -14,7 +14,7 @@ dependencies = [
 
 [project.optional-dependencies]
 ai = [
-    "pydantic-ai>=0.1",
+    "pydantic-ai>=1.102.0",
     "anthropic>=0.42",
 ]
 
